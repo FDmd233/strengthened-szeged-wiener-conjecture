@@ -2,7 +2,7 @@
 
 This repository contains the manuscript **The Strengthened Szeged--Wiener Conjecture** by **Zhijie He**, together with an exact finite certificate.
 
-The manuscript gives a proposed proof of Conjecture 5 of Bonamy, Knor, Lužar, Pinlou and Škrekovski (2017): if $G$ is a 2-connected graph of order $n\ge 10$ and
+For $1\le t\le n-1$, let $K_n^t$ be the graph obtained from $K_{n-1}$ by adding a vertex adjacent to exactly $t$ vertices of the clique. The manuscript gives a proposed proof of Conjecture 5 of Bonamy, Knor, Lužar, Pinlou and Škrekovski (2017): if $G$ is a simple 2-connected graph of order $n\ge 10$ and
 
 $$
 G\not\cong K_n,
@@ -18,7 +18,7 @@ $$
 \operatorname{Sz}(G)-W(G)\ge 2n.
 $$
 
-The argument completes the dominated-vertex induction from the 2017 paper. Complete dominated deletions are handled by an exact formula for $K_n^t$; the two exceptional 2-connected deletions are treated by direct true-twin counts; and non-2-connected deletions are reduced to finitely many low-order block pieces.
+The proposed argument develops the dominated-vertex induction from the 2017 paper. Complete dominated deletions are handled by an exact formula for $K_n^t$; the two exceptional 2-connected deletions are treated by direct true-twin counts; and non-2-connected deletions are reduced to finitely many low-order block pieces.
 
 > **Verification status.** The manuscript has been submitted to MathDB as a proposed solution. Independent verification has been requested, and MathDB currently keeps the problem open. This repository should therefore be read as a reproducible proposed proof, not as a claim of peer-reviewed acceptance.
 
@@ -33,7 +33,7 @@ The [dominated-vertex induction audit](verification/DOMINATED_INDUCTION_AUDIT.md
 
 ## Exact finite certificate
 
-The finite verification used in Section 5 is available both as an unpacked directory and as the original archive:
+The finite verification used in Section 5 is available as an unpacked directory and as the original archive. Use the unpacked documentation for the current statement of what the certificate checks:
 
 - [`certificate/`](certificate/)
 - [`Szeged_Wiener_Exact_Certificate_2026-09-08.zip`](Szeged_Wiener_Exact_Certificate_2026-09-08.zip)
@@ -68,7 +68,9 @@ n10 105 min 20 bad 0
 n11 160 min 23 bad 0
 ~~~
 
-GitHub Actions runs the exact certificate on pushes and on pull requests that affect the package. It also rebuilds the manuscript in those pull requests and checks the LaTeX log.
+The order-ten base and the two gluing searches count generated occurrences, not isomorphism classes. In particular, the 160 checked order-eleven gluings have minimum $23$. The analytic estimate for the unchecked gluings gives $\eta(G)\ge22$.
+
+GitHub Actions checks the recorded hashes, runs the finite certificate, and rebuilds the manuscript on configured pushes and pull requests. These checks do not independently validate the all-orders argument.
 
 ## Build
 

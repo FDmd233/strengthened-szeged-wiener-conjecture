@@ -2,7 +2,7 @@ name: Build and verify manuscript
 
 on:
   push:
-    branches: [main, 'research-revision/szeged-20261203']
+    branches: [main, 'research-revision/szeged-20261203', 'research-revision/formulas-20261203']
   pull_request:
   workflow_dispatch:
 

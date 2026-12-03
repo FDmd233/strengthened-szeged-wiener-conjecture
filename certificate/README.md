@@ -19,8 +19,9 @@ paper itself.  No numerical approximation is used anywhere in this archive.
    one deleted vertex.  The resulting minimum is `L(9)=17`.
 
 2. **The two final block gluings.**  Only `(6,6)` at order 10 and `(6,7)` at
-   order 11 survive the analytic deficit estimate.  The exact minima are 20
-   and 23, respectively.
+   order 11 survive the analytic deficit estimate.  The verifier enumerates only configurations not settled by the analytic bound.
+   In those finite lists the minima are 20 and 23, respectively. The bound for
+   the full order-eleven branch is 22, not a claim that its overall minimum is 23.
 
 3. **Order-ten base.**  The proof reduces any hypothetical order-ten graph
    with eta below 20 to two successive dominated extensions of an order-eight

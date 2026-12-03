@@ -67,10 +67,10 @@ We prove the conjecture.  The argument completes the dominated-vertex induction
 introduced in their work.  Complete deletions are handled by an exact formula for
 $K_n^t$; the two exceptional $2$-connected deletions are treated by direct
 true-twin counts; and non-$2$-connected deletions are reduced to a short list of
-small block-pieces.  The finite part of the proof is confined to graphs of order at
-most ten and is verified by an exact, reproducible certificate supplied with the
-paper.  No floating-point computation or graph-isomorphism reduction is used in the
-critical order-ten check.
+small block-pieces. An exact certificate checks the small-piece bounds, the
+order-ten base, and the remaining gluings at orders ten and eleven. The
+order-ten base check uses neither floating-point arithmetic nor
+isomorphism deduplication.
 \end{abstract}
 
 \maketitle
@@ -130,7 +130,7 @@ supplementary certificate merely evaluates the definitions on those universes.
 
 \medskip
 \noindent\emph{Related work.}
-Zhang and Li \cite{ZhangLi2026} subsequently posted a preprint addressing
+Zhang and Li \cite{ZhangLi2026} posted a preprint in September 2026 addressing
 the same conjecture and giving examples with equality.  The argument
 presented here is based on dominated-vertex deletion, exact small-piece
 bounds, and a finite certificate.
@@ -677,7 +677,7 @@ We next isolate the two small gluings left by \cref{lem:deficits}.
 \begin{proposition}[Glue certificate]\label{prop:glue}
 In the block-decomposition setting of \cref{sec:blocks}, suppose $k=2$.
 If $n=10$ and $(s_1,s_2)=(6,6)$, then $\eta(G)\ge20$; if $n=11$ and
-$(s_1,s_2)=(6,7)$, then $\eta(G)\ge23$.
+$(s_1,s_2)=(6,7)$, then $\eta(G)\ge22$.
 \end{proposition}
 
 \begin{proof}
@@ -688,10 +688,11 @@ need be glued.  The piece generation in \cref{prop:pieces} yields 15 such
 piece occurrences; there are 105 relevant unordered gluing configurations.
 Their exact minimum is $20$.
 
-For $(6,7)$, the lower bounds $L(6)=8$ and $L(7)=11$ show that only pieces
-attaining these two minima can possibly give a value below $22$.  There are
-10 and 16 such occurrences, respectively, producing 160 gluings.  Their
-minimum is $23$.
+For $(6,7)$, the block inequality gives $\eta(G)\ge22$ whenever
+$\eta(G_1)+\eta(G_2)\ge20$. Since $L(6)=8$ and $L(7)=11$, only a pair of
+pieces attaining these minima remains to be checked. The 10 and 16 such
+piece occurrences give 160 gluings, on which the exact minimum is $23$.
+This proves the bound $22$ in the full $(6,7)$ case.
 \end{proof}
 
 The last finite statement supplies the induction base at order ten when a
