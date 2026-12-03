@@ -1,16 +1,16 @@
-# Repository Publication and Integrity Record
+# Dated Repository Artifacts and Verification
 
 **Repository:** `FDmd233/strengthened-szeged-wiener-conjecture`
 
-**First complete public artifact commit:** `f4dd375fbedc5153cc7aa13c8102f1c0f4eb3056`
+**Earliest complete artifact commit identified in this repository:** [`f4dd375f`](https://github.com/FDmd233/strengthened-szeged-wiener-conjecture/commit/f4dd375fbedc5153cc7aa13c8102f1c0f4eb3056)
 
-**Artifact build time (UTC):** `2026-09-08T17:32:11Z`
+**Artifact commit timestamp (UTC):** `2026-09-08T17:32:11Z`
 
-**Verification workflow run:** `34257517977`
+**Verification workflow run:** [`34257517977`](https://github.com/FDmd233/strengthened-szeged-wiener-conjecture/actions/runs/34257517977)
 
-The commit above is the first commit in this repository containing the complete manuscript source, a compiled PDF, the unpacked exact finite certificate, the fixed Graph Atlas input snapshots, and a downloadable certificate archive.
+The identified commit contains the complete manuscript source, a compiled PDF, the unpacked exact finite certificate, the fixed Graph Atlas input snapshots, and a downloadable certificate archive.
 
-GitHub Actions generated the public artifacts from the manuscript and certificate sources. In the same run, NetworkX 3.6.1 regenerated the fixed Atlas snapshots, their SHA256 digests were checked, the C++17 certificate was compiled and executed, and the manuscript was compiled with XeLaTeX. The workflow completed successfully.
+The run started on parent commit `7248d62d` and produced the linked artifact commit from the manuscript and certificate sources. In the same run, NetworkX 3.6.1 regenerated the fixed Atlas snapshots, their SHA256 digests were checked, the C++17 certificate was compiled and executed, and the manuscript was compiled with XeLaTeX. The workflow completed successfully.
 
 The exact certificate reproduced the critical finite outputs, including
 
@@ -30,4 +30,4 @@ certificate verification: PASS
 
 ## Status note
 
-This record documents public availability, reproducibility, and file integrity. It does **not** constitute peer review or independent mathematical endorsement. The manuscript is presented as a claimed proof of Conjecture 5 of Bonamy, Knor, Luzar, Pinlou and Skrekovski (2017); at the time of this record, MathDB still lists the problem as open and independent verification has been requested.
+This record documents a dated commit and a successful reproduction of the listed checks. It does not establish when the repository first became publicly accessible, mathematical priority, peer review, or external mathematical endorsement. The manuscript remains a proposed proof of Conjecture 5 of Bonamy, Knor, Lužar, Pinlou and Škrekovski (2017), submitted to MathDB for verification.

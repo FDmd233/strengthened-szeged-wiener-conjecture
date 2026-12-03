@@ -1,6 +1,6 @@
-# Independent audit of the final dominated-vertex induction
+# Supplement to the final dominated-vertex induction
 
-Scope: this audit checks the logic *after* the source-paper lemmas
+Scope: this repository supplement checks the logic *after* the source-paper lemmas
 and the supplied finite certificate have been established.
 It records exactly what is required to turn those local inputs
 into the conjectured all-orders theorem. It is not a replacement for
