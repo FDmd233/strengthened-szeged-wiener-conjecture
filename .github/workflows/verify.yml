@@ -58,7 +58,24 @@ jobs:
           fi
           pdfinfo "$output/$paper.pdf" | grep -E '^(Pages|Page size|File size):'
 
+      - name: Compare the committed PDF with the rebuild
+        shell: bash
+        run: |
+          set -euo pipefail
+          comparison=$(mktemp -d)
+          trap 'rm -rf "$comparison"' EXIT
+          published=Szeged_Wiener_2026-09-08.pdf
+          rebuilt="$RUNNER_TEMP/szeged-paper/$published"
+          pdftotext -layout "$published" "$comparison/published.txt"
+          pdftotext -layout "$rebuilt" "$comparison/rebuilt.txt"
+          diff -u "$comparison/published.txt" "$comparison/rebuilt.txt"
+          mkdir -p "$comparison/published" "$comparison/rebuilt"
+          pdftoppm -r 96 -gray -aa no -aaVector no "$published" "$comparison/published/page"
+          pdftoppm -r 96 -gray -aa no -aaVector no "$rebuilt" "$comparison/rebuilt/page"
+          diff -qr "$comparison/published" "$comparison/rebuilt"
+
       - name: Retain the rebuilt PDF
+        if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
           name: szeged-wiener-paper
