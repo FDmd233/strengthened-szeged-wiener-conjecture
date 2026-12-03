@@ -10,7 +10,7 @@ the original graph enumeration or a journal referee's certification.
 
 For a simple 2-connected graph $G$ of order $n\ge10$, excluding
 $K_n,K_n^2,K_n^{n-2}$, the paper claims
-$\eta(G)=\operatorname{Sz}(G)-W(G)\ge2n$.
+$\eta(G)=\mathrm{Sz}(G)-W(G)\ge2n$.
 All "dominated pairs" $(u,v)$ are required to have **distinct**
 $u\ne v$ and $N[u]\subseteq N[v]$. Without the distinctness
 convention the quoted deletion lemma is false (because $u=v$
@@ -48,7 +48,7 @@ The lemma on good edges gives
 
 The extra term comes from choosing one neighbor $w_i$ of $u$
 in every block and counting, for each unordered pair $(i,j)$,
-**four** good edges for $\{w_i,w_j\}$ compared with
+**four** good edges for $`\{w_i,w_j\}`$ compared with
 graph distance **two**; its contribution is two.
 
 For $5\le s\le9$, the exact lower-bound table is

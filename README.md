@@ -15,7 +15,7 @@ $$
 then
 
 $$
-\operatorname{Sz}(G)-W(G)\ge 2n.
+\mathrm{Sz}(G)-W(G)\ge 2n.
 $$
 
 The proposed argument develops the dominated-vertex induction from the 2017 paper. Complete dominated deletions are handled by an exact formula for $K_n^t$; the two exceptional 2-connected deletions are treated by direct true-twin counts; and non-2-connected deletions are reduced to finitely many low-order block pieces.
